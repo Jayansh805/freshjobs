@@ -1,0 +1,12 @@
+{
+  "name": "freshjobs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm i && cd ../frontend && npm i",
+    "dev:api": "cd backend && npm run dev",
+    "dev:ui": "cd frontend && npm start",
+    "build:ui": "cd frontend && npm run build",
+    "scrape": "cd backend && npm run scrape"
+  }
+}
